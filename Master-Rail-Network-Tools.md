@@ -3,7 +3,7 @@ A set of Python scripts has been developed to perform the data handling and proc
 * Affected feature classes must not be active in ArcCatalog when the script is running.
 * All of the geodatabase feature classes (arcs, nodes and routes) must be included in the ArcMap document.
 
-## Updating the Geodatabase Following Network Edits
+# Updating the Geodatabase Following Network Edits
 Editing Notes:
 * If a new arc is digitized, the following fields in the arc table must be manually updated: _MILES_, _MODES1_, _MODES2_, and _DIRECTIONS_.
 * _ANODE_ and _BNODE_ in the arc table should never be manually edited; the scripts will update these values automatically.
@@ -25,13 +25,13 @@ Run the **Update Network Edits** tool (used for edits including deleting arcs, d
 
 Edits to feature class field values (with the exception of _NODE_ in the node feature class and _MILES_ in the arc feature class) do not require any additional processing.
 
-## Updating _ANODE_–_BNODE_ Values
+# Updating _ANODE_–_BNODE_ Values
 Run the **Update Anode Bnode Values** tool (used when new nodes are added to the network or when new node numbers are assigned in the node feature class).
 1. First, manually update the _NODE_ for the new nodes in the node feature class (CTA rail stations use the node range 30000-38999 and CTA rail junctions use 39000-39999; Metra stations use 40000-48999 and Metra junctions use 49000-49999).
 2. Running the tool will call **update_anode_bnode_values.py** to revise _ANODE_ and _BNODE_ in the arc feature class with the _NODE_ values in the node feature class.
    * If links were previously split, the SAS program **update_split_itinerary.sas** is called (via **sasrun.bat**) to update the node values in the itinerary coding for routes affected by split links with the newly-assigned node numbers.
 
-## Importing Rail Route Coding into the Geodatabase
+# Importing Rail Route Coding into the Geodatabase
 Run the **Import Rail Coding** tool.
 
 ![Figure 3. Import Rail Coding Tool](https://github.com/CMAP-REPOS/mrn_programs/blob/develop/docs/img/import_rail_coding.png)
@@ -52,7 +52,7 @@ or
      * **read_path_output.sas** is then called to insert the shortest path data into the itineraries and recalculate all appropriate variables.
 3. The Python script then completes the task of importing new/revised coding into the geodatabase.
 
-## Creating Scenario Network Rail Files for Modeling in Emme
+# Creating Scenario Network Rail Files for Modeling in Emme
 Run the **Generate Rail Files** tool.
 
 [Figure 4. Generate Rail Files Tool](https://github.com/CMAP-REPOS/mrn_programs/blob/develop/docs/img/generate_rail_files.png)
