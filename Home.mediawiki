@@ -35,7 +35,8 @@ Run the '''“Update Anode Bnode Values”''' tool (used when new nodes are adde
 === Importing Rail Route Coding into the Geodatabase ===
 Run the '''“Import Rail Coding”''' tool.
 
-[[File:https://github.com/CMAP-REPOS/mrn_programs/blob/develop/docs/img/import_rail_coding.png|frame|left|800px|Figure 3. Import Rail Coding Tool]]<br clear=all>
+[[https://github.com/CMAP-REPOS/mrn_programs/blob/develop/docs/img/import_rail_coding.png]]<br>
+''Figure 3. Import Rail Coding Tool''<br clear=all>
 
 The arguments required are the data input files.  Either
 :* - ''Future Rail Coding Spreadsheet'': navigate to the spreadsheet containing coding for future rail service.
@@ -56,7 +57,8 @@ or
 === Creating Scenario Network Rail Files for Modeling in Emme ===
 Run the '''“Generate Rail Files”''' tool.
 
-[[File:generate_rail_files_20230322.png|frame|left|800px|Figure 4. Generate Rail Files Tool]]<br clear=all>
+[[https://github.com/CMAP-REPOS/mrn_programs/blob/develop/docs/img/generate_rail_files.png]]<br>
+''Figure 4. Generate Rail Files Tool''<br clear=all>
 
 Required arguments:
 * - The path of the source MRN geodatabase.
