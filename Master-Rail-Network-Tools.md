@@ -55,7 +55,7 @@ or
 # Creating Scenario Network Rail Files for Modeling in Emme
 Run the **Generate Rail Files** tool.
 
-[Figure 4. Generate Rail Files Tool](https://github.com/CMAP-REPOS/mrn_programs/blob/develop/docs/img/generate_rail_files.png)
+![Figure 4. Generate Rail Files Tool](https://github.com/CMAP-REPOS/mrn_programs/blob/develop/docs/img/generate_rail_files.png)
 
 Required arguments:
 * The path of the source MRN geodatabase.
