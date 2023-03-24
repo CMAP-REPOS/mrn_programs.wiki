@@ -1,4 +1,3 @@
-# Master Rail Network Tools
 A set of Python scripts has been developed to perform the data handling and processing needs of maintaining the CMAP rail geodatabase.  These scripts are stored as tools in the **Master Rail Network Tools** toolbox and are called within an ArcMap document.  Here are some tips on running these scripts:
 * An edit session must be closed prior to running the scripts.
 * Affected feature classes must not be active in ArcCatalog when the script is running.
